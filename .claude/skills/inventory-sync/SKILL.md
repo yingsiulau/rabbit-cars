@@ -26,7 +26,9 @@ python3 tools/check_inventory.py --apply    # SOLD löschen + Preise übernehmen
 ## 2. Neue Inserate finden (echter Browser nötig, Cloudflare)
 Built-in Browser (`mcp__Claude_Browser__*`), `https://www.autoscout24.ch/de/s/seller-63793`:
 - Tabs: Personenwagen / Wohnmobile / Motorräder (Motorräder-Tab führt auf `https://www.motoscout24.ch/de/s/seller-63793`).
-- Inserat-IDs: `document.querySelectorAll('a[href*="/d/"]')` bzw. Links mit `/detail/<id>`; Autos sind paginiert (20 pro Seite, Seite 2 per Klick auf "2"). Auf dem Tab steht die Anzahl, mit der gesammelten ID-Liste abgleichen (Anzahl muss stimmen!).
+- Inserat-IDs aus den Karten lesen: `a[href^="/de/d/"]`, ID = Zahl am Ende des Links (`/de/d/<slug>-<id>`). Erst ~4 s warten, dann langsam durchscrollen (Karten laden lazy); Seite 1 hat 20 Autos. Seite 2 über den Pager-Button "2" (die URL zeigt dann `?pagination[page]=1`, das ist normal) und wieder scrollen. **Nicht** auf einer `?pagination…`-URL starten, dort sind teils nur 4 Karten im DOM; immer von `https://www.autoscout24.ch/de/s/seller-63793` ausgehen. Die Summe muss der Zahl im Tab ("Personenwagen (24)") entsprechen, sonst nochmals laden.
+- Das Cookie-Banner muss nicht bedient werden (nicht akzeptieren).
+- Motorräder: `https://www.motoscout24.ch/de/s/seller-63793`, Karten sind `article`-Elemente mit Link `/de/d/<slug>-<id>`, Preis steht im Kartentext.
 - Vergleiche die ID-Liste mit `id:`-Einträgen in `src/data/vehicles.ts`, `campers.ts`, `motorcycles.ts`. IDs, die auf der Seite stehen, aber nicht in den Daten -> **neu**. IDs in den Daten, die auf der Seite fehlen -> verkauft (sollte schon Schritt 1 gemeldet haben; bei Widerspruch Seite erneut laden, nicht raten).
 - Zeigt die Seite einen Cloudflare-Check oder weniger Inserate als erwartet: abbrechen, nichts verändern, berichten.
 

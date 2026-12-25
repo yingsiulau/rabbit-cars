@@ -1,5 +1,5 @@
 // Mock-Daten der aktuellen Rabbit-Cars Camper/Wohnmobile (Stand: Scrape von
-// autoscout24.ch/de/s/seller-63793, Kategorie "Wohnmobile", 09.08.2026).
+// autoscout24.ch/de/s/seller-63793, Kategorie "Wohnmobile", 25.12.2026).
 // Später wird dieses Modul durch einen echten Fetch ersetzt (AS24 Händler-Feed / Listing API).
 
 import type { Vehicle } from "./vehicles";

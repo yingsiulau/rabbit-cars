@@ -1,5 +1,5 @@
 // Mock-Daten der aktuellen Rabbit-Cars Occasionen (Stand: Scrape von
-// autoscout24.ch/de/s/seller-63793, 22.10.2026).
+// autoscout24.ch/de/s/seller-63793, 25.12.2026).
 // Später wird dieses Modul durch einen echten Fetch ersetzt (AS24 Händler-Feed / Listing API).
 // Struktur bleibt gleich, damit der Umbau nur diese Datei betrifft.
 
@@ -38,6 +38,329 @@ const IMG = (path: string) => `https://images.autoscout24.ch/public/listing/${pa
 const IMG2 = (path: string) => `https://listing-images.autoscout24.ch/listing/${path}?w=1920`;
 
 const rawVehicles: Omit<Vehicle, "category">[] = [
+  {
+    id: "21091316",
+    name: "Volvo V60 B3 Benzin Mild Hybrid Essential DCT",
+    highlights: "CH Fahrzeug · 1. Hand · Seriöser Vorbesitzer · Garantie · Service · Mild Hybrid",
+    description: `Schöner Volvo V60 B3 Mild Hybrid
+CH Fahrzeug aus Seriöser 1.HAND
+Inkl. Garantie
+LED Scheinwerfer
+Apple Carplay / Android Auto
+Navi / Bluetooth / DAB Radio
+Virtual Cockpit mit Google Maps
+Rückfahrkamera
+UVM!!!
+
+Leasing/Kredit/Eintausch Möglich
+!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
+Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
+Irrtümer und Zwischenverkauf vorbehalten`,
+    price: "CHF 25'900.–",
+    firstRegistration: "05.2024",
+    fuel: "Mild-Hybrid Benzin/Elektro",
+    km: "68'000 km",
+    power: "163 PS (120 kW)",
+    transmission: "Halbautomatisches Getriebe",
+    consumption: "6.8 l/100 km",
+    image: IMG("316/21091316/1728784182.jpeg"),
+    images: [
+      "https://images.autoscout24.ch/public/listing/316/21091316/910719428.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/316/21091316/152118619.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/316/21091316/45823932.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/316/21091316/1597705301.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/316/21091316/1309052426.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/316/21091316/1835243863.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/316/21091316/565338412.jpeg?w=1920",
+    ],
+    detailUrl: `${BASE}/21091316`,
+  },
+  {
+    id: "21091290",
+    name: "Mercedes-Benz C 450 AMG 4Matic 7G-Tronic",
+    highlights: "CH Fahrzeug · Garantie · Ab MFK · Ab Service · Burmester Soundsystem · DAB",
+    description: `Schöner Mercedes-Benz C450 AMG 4MATIC
+CH-Fahrzeug
+12 Monate Garantie
+Ab MFK 2026
+Frisch ab Mercedes-Benz Service
+Burmester Soundsystem
+DAB+ / Radio / Bluetooth
+Navigationssystem
+Leder Alcantara Ausstattung
+Sitzheizung
+LED Scheinwerfer
+UVM!!!
+
+Leasing/Kredit/Eintausch Möglich
+!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
+Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
+Irrtümer und Zwischenverkauf vorbehalten`,
+    price: "CHF 20'900.–",
+    firstRegistration: "01.2016",
+    fuel: "Benzin",
+    km: "144'000 km",
+    power: "367 PS (270 kW)",
+    transmission: "Automat",
+    consumption: "7.9 l/100 km",
+    image: IMG("290/21091290/1706870154.jpeg"),
+    images: [
+      "https://images.autoscout24.ch/public/listing/290/21091290/801505012.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/290/21091290/784923858.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/290/21091290/1138050515.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/290/21091290/1299975567.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/290/21091290/773086322.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/290/21091290/891439496.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/290/21091290/511714425.jpeg?w=1920",
+    ],
+    detailUrl: `${BASE}/21091290`,
+  },
+  {
+    id: "21056491",
+    name: "Mercedes-Benz S 400 Coupé 4Matic 7G-Tronic",
+    highlights: "Sehr Gepflegt · Frisch ab Service · Ab MFK · 8FACH Bereift · 12 Monate Garantie · Allrad",
+    description: `Wunderschöner Mercedes-Benz S400 mit AMG Line
+Sehr Gepflegtes Fahrzeug
+Frisch ab Service + ab MFK
+8FACH Bereift mit Kompletträder
+12 Monate Garantie
+Nahezu Vollausstattung Wie:
+Burmester Soundsystem
+360GRAD Kamera + Rückfahrkamera
+Sitzheizung+Sitzkühlung
+Keyless Entry+Go
+Glasdach
+Head-Up Display
+Ambientebeleuchtung
+Softclose
+UVM!!!
+
+Leasing/Kredit/Eintausch Möglich
+!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
+Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
+Irrtümer und Zwischenverkauf vorbehalten`,
+    price: "CHF 37'900.–",
+    firstRegistration: "01.2017",
+    fuel: "Benzin",
+    km: "144'500 km",
+    power: "367 PS (270 kW)",
+    transmission: "Automat",
+    consumption: "8.9 l/100 km",
+    image: IMG("491/21056491/1414542491.jpeg"),
+    images: [
+      "https://images.autoscout24.ch/public/listing/491/21056491/239748858.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/491/21056491/204670045.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/491/21056491/1618462859.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/491/21056491/275609059.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/491/21056491/1626641630.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/491/21056491/1579286145.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/491/21056491/1907556016.jpeg?w=1920",
+    ],
+    detailUrl: `${BASE}/21056491`,
+  },
+  {
+    id: "21055755",
+    name: "BMW 435i Cabriolet xDrive Steptronic",
+    highlights: "Top Ausstattung · Keyless Entry+Go · Harman Kardon Soundsystem · Head-Up Display · Servicegepflegt · 12 Monate Garantie",
+    description: `WUNDERSCHÖNER BMW 435i CABRIOLET XDRIVE
+M-Packet
+Servicegepflegt
+Frisch ab MFK
+12 Monate Garantie
+Tolle Aussatttung Wie:
+Harman Kardon Soundsystem
+Nackenwärmer
+Rückfahrkamera
+LED Scheinwerfer
+Keyless Entry + Go
+DAB+ / Bluetooth / Navi
+UVM!!!
+
+Leasing/Kredit/Eintausch Möglich
+!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
+Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
+Irrtümer und Zwischenverkauf vorbehalten`,
+    price: "CHF 17'900.–",
+    firstRegistration: "11.2014",
+    fuel: "Benzin",
+    km: "149'900 km",
+    power: "306 PS (225 kW)",
+    transmission: "Automat",
+    consumption: "8.1 l/100 km",
+    image: IMG("755/21055755/967345622.jpeg"),
+    images: [
+      "https://images.autoscout24.ch/public/listing/755/21055755/1514076567.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/755/21055755/1878423504.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/755/21055755/1742197023.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/755/21055755/303850493.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/755/21055755/1775474694.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/755/21055755/353307783.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/755/21055755/1402146611.jpeg?w=1920",
+    ],
+    detailUrl: `${BASE}/21055755`,
+  },
+  {
+    id: "21055793",
+    name: "Maserati GranCabrio Sport Automatica",
+    highlights: "Sehr Gepflegt · Frisch ab MFK · Frisch ab Maserati Service · H&R Tieferlegungsfedern · Tolle Farbkombination",
+    description: `Wunderschöner Grancabrio Sport
+Sehr Gepflegtes Fahrzeug
+Frisch ab Maserati Service
+Frisch ab MFK
+H&R Tieferlegungsfedern
+Tolle Farbkombination
+UVM!!!
+
+Kredit/Eintausch Möglich
+!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
+Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
+Irrtümer und Zwischenverkauf vorbehalten`,
+    price: "CHF 44'900.–",
+    firstRegistration: "03.2012",
+    fuel: "Benzin",
+    km: "94'500 km",
+    power: "450 PS (331 kW)",
+    transmission: "Automat",
+    consumption: "14.5 l/100 km",
+    image: IMG("793/21055793/228627860.jpeg"),
+    images: [
+      "https://images.autoscout24.ch/public/listing/793/21055793/1682338972.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/793/21055793/507545749.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/793/21055793/2133300541.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/793/21055793/2073924106.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/793/21055793/226900021.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/793/21055793/1847675842.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/793/21055793/299274823.jpeg?w=1920",
+    ],
+    detailUrl: `${BASE}/21055793`,
+  },
+  {
+    id: "21002092",
+    name: "Lamborghini Urus E-Gear",
+    highlights: "CH-Fahrzeug · Ab Service · Neue Reifen · Mattschwarz Foliert · Original Marrone Alcestis · Nahezu Vollausstattung",
+    description: `Wunderschöner Urus in Seltener Farbkombination
+CH-Fahrzeug
+Professionell Matt Schwarz Foliert
+Originalfarbe Marrone Alcestis (Braun/Gold)
+Ab Service / ab MFK
+Neue Reifen
+Nahezu Vollausstattung Wie:
+Head-Up Display
+B&O 3D Soundsystem
+Glasdach Inkl. Sonnenrollo
+Q-Citura Ledersitze
+23" Felgen
+Massagesitze
+Sitzheizung + Sitzkühlung
+Elekt. Anhängerkupplung
+Carbon Packet
+UVM!!!
+
+Leasing/Kredit/Eintausch Möglich
+!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
+Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
+Irrtümer und Zwischenverkauf vorbehalten`,
+    price: "CHF 184'900.–",
+    firstRegistration: "01.2022",
+    fuel: "Benzin",
+    km: "106'000 km",
+    power: "650 PS (478 kW)",
+    transmission: "Halbautomatisches Getriebe",
+    consumption: "12.7 l/100 km",
+    image: IMG("92/21002092/507943622.jpeg"),
+    images: [
+      "https://images.autoscout24.ch/public/listing/92/21002092/1836444679.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/92/21002092/1195716376.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/92/21002092/1484634965.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/92/21002092/318431318.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/92/21002092/1931610678.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/92/21002092/365499956.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/92/21002092/2087527824.jpeg?w=1920",
+    ],
+    detailUrl: `${BASE}/21002092`,
+  },
+  {
+    id: "20992076",
+    name: "BMW M3 DSG Limousine",
+    highlights: "Grail Auspuffanlage · Titan Forged Felgen · KW Tieferlegung · Eventuri Ansaugung",
+    description: `Wunderschöne und Sehr Gepflegte BMW M3 Limousine
+Diverses Tuning Eingetragen
+Wird Frisch ab MFK Verkauft
+19" Titan Forged Felgen (Eingetragen)
+Originalfelgen Vorhanden
+KW Tieferlegung (Eingetragen)
+Grail Auspuffanlage (Inkl. Gutachten)
+Eventuri Ansaugung (Eingetragen)
+Drosselklappensteller Ersetzt
+DKG Komplettservice Inkl. Getriebe Neu Angelernt
+Koppelstangen Vorne Ersetzt
+Neue Starterbatterie
+UVM!!!
+
+Kredit/Eintausch Möglich
+!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
+Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
+Irrtümer und Zwischenverkauf vorbehalten`,
+    price: "CHF 49'900.–",
+    firstRegistration: "05.2011",
+    fuel: "Benzin",
+    km: "158'000 km",
+    power: "420 PS (309 kW)",
+    transmission: "Halbautomatisches Getriebe",
+    consumption: "11.2 l/100 km",
+    image: IMG("76/20992076/42420974.jpeg"),
+    images: [
+      "https://images.autoscout24.ch/public/listing/76/20992076/182860383.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/76/20992076/186766412.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/76/20992076/2086823846.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/76/20992076/1683383161.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/76/20992076/1898348946.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/76/20992076/1375263753.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/76/20992076/1063029426.jpeg?w=1920",
+    ],
+    detailUrl: `${BASE}/20992076`,
+  },
+  {
+    id: "20966820",
+    name: "Porsche Macan Turbo Performance PDK",
+    highlights: "12 Monate Garantie · Zusätzlich Sommerreifen · Top Ausstattung · Gepflegter Zustand · Turbo Performance",
+    description: `Schöner Porsche Turbo Performance
+12 Monate Garantie
+4 Zusätzliche Sommerreifen
+Tolle Ausstattung Wie:
+Keyless Entry+Drive
+Panoramadach
+Alcantara Dachhimmel
+BOSE Soundsystem
+Elekt. Sitze 18 Weg + Memory
+Luftfahrwerk
+21" Felgen
+360GRAD Kamera + Rückfahrkamera
+UVM!!!
+
+Leasing/Kredit/Eintausch Möglich
+!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
+Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
+Irrtümer und Zwischenverkauf vorbehalten`,
+    price: "CHF 39'900.–",
+    firstRegistration: "04.2018",
+    fuel: "Benzin",
+    km: "104'000 km",
+    power: "440 PS (324 kW)",
+    transmission: "Halbautomatisches Getriebe",
+    consumption: "9.7 l/100 km",
+    image: IMG("820/20966820/741153067.jpeg"),
+    images: [
+      "https://images.autoscout24.ch/public/listing/820/20966820/1787140749.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/820/20966820/1451314423.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/820/20966820/881510420.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/820/20966820/832096038.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/820/20966820/1195480818.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/820/20966820/43094343.jpeg?w=1920",
+      "https://images.autoscout24.ch/public/listing/820/20966820/2050232782.jpeg?w=1920",
+    ],
+    detailUrl: `${BASE}/20966820`,
+  },
   {
     id: "20923459",
     name: "VW T6 Multivan 2.0 TDI Trendline 4Motion DSG Bulli",
@@ -125,47 +448,6 @@ Irrtümer und Zwischenverkauf Vorbehalten`,
     detailUrl: `${BASE}/20923273`,
   },
   {
-    id: "20922157",
-    name: "Audi RS Q3 Sportback quattro S tronic",
-    highlights: "Full Black · Vollausstattung · B&O Soundsystem · Abstandsregeltempomat · Schiebedach",
-    description: `Wunderschöner Audi RS Q3 Sportback
-8FACH Bereift
-12MONATE Garantie
-Ab MFK + ab Service
-Vollausstattung wie:
-21" Felgen
-B&O Soundsystem
-Carbon Applikation
-Nappa Leder mit Rautensteppung
-Abstandsregeltempomat
-Glas-Schiebedach
-360GRAD Kamera + Rückfahrkamera
-UVM!!!
-
-Leasing/Kredit/Eintausch Möglich
-!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
-Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
-Irrtümer und Zwischenverkauf Vorbehalten`,
-    price: "CHF 36'900.–",
-    firstRegistration: "12.2020",
-    fuel: "Benzin",
-    km: "133'000 km",
-    power: "400 PS (294 kW)",
-    transmission: "Halbautomatisches Getriebe",
-    consumption: "10.3 l/100 km",
-    image: IMG("157/20922157/1771580832.jpeg"),
-    images: [
-      "https://images.autoscout24.ch/public/listing/157/20922157/117520216.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/157/20922157/1739293304.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/157/20922157/14599823.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/157/20922157/1074758572.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/157/20922157/557671334.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/157/20922157/1442906882.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/157/20922157/721578655.jpeg?w=1920",
-    ],
-    detailUrl: `${BASE}/20922157`,
-  },
-  {
     id: "20922097",
     name: "Audi Q5 40 TDI sport quattro S-tronic",
     highlights: "Tolle Ausstattung · Gepflegter Zustand · 360° Kamera · Glas-Schiebedach · S-Line",
@@ -208,50 +490,6 @@ Irrtümer und Zwischenverkauf Vorbehalten`,
       "https://images.autoscout24.ch/public/listing/97/20922097/714067311.jpeg?w=1920",
     ],
     detailUrl: `${BASE}/20922097`,
-  },
-  {
-    id: "20922042",
-    name: "Land Rover Range Rover Velar D 300 First Edition Automatic",
-    highlights: "Velar D300 First Edition · Distanzscheiben · 22\" Felgen · Vollausstattung · Garantie",
-    description: `Wunderschöner Velar D300 First Edition R-Dynamic
-12MONATE Garantie
-Ab Service + ab MFK
-Distanzscheiben (Eingetragen)
-Vollausstattung:
-Luftfahrwerk
-Massage Sitze
-Sitzheizung+sitzkühlung
-Panoramadach
-Rückfahrkamera
-22" Felgen
-R-Dynamic
-Elekt. Sitze
-Meridian Soundsystem
-Keyless Entry+go
-UVM!!!
-
-Leasing/Kredit/Eintausch Möglich
-!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
-Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
-Irrtümer und Zwischenverkauf Vorbehalten`,
-    price: "CHF 27'900.–",
-    firstRegistration: "03.2018",
-    fuel: "Diesel",
-    km: "155'000 km",
-    power: "300 PS (221 kW)",
-    transmission: "Automat",
-    consumption: "6.4 l/100 km",
-    image: IMG("42/20922042/1546206875.jpeg"),
-    images: [
-      "https://images.autoscout24.ch/public/listing/42/20922042/2092870246.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/42/20922042/626142948.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/42/20922042/554601585.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/42/20922042/440798533.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/42/20922042/792159327.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/42/20922042/1745227640.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/42/20922042/1752488497.jpeg?w=1920",
-    ],
-    detailUrl: `${BASE}/20922042`,
   },
   {
     id: "20866980",
@@ -426,56 +664,6 @@ Irrtümer und Zwischenverkauf Vorbehalten`,
     detailUrl: `${BASE}/20801939`,
   },
   {
-    id: "20749090",
-    name: "Mercedes-Benz E 450 AMG Line 4Matic 9G-Tronic",
-    highlights: "Top Ausstattung · 8-fach bereift · Frisch ab MFK · Frisch ab Service · Gratis Service · CH-Fahrzeug",
-    description: `Wunderschöner Mercedes-Benz E450 4MATIC
-Gepflegter Zustand
-Frisch ab MFK
-Frisch ab Service
-CH Fahrzeug mit Gratis Service bis 100'000KM
-8FACH Bereift
-12MONATE Garantie
-Neue Reifen
-Top Ausstattung wie:
-AMG Line
-Ambiente Beleuchtung
-Sitzheizung
-Burmester Soundsystem
-Glas-Schiebedach
-360GRAD Kamera + Rückfahrkamera
-LED Scheinwerfer
-Head Up Display
-Spurhalte Assistent
-Totwinkel Assistent
-Elekt. Sitze + Memory
-Virtual Cockpit
-UVM!!!
-
-Leasing/Kredit/Eintausch Möglich
-!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
-Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
-Irrtümer und Zwischenverkauf Vorbehalten`,
-    price: "CHF 39'900.–",
-    firstRegistration: "06.2019",
-    fuel: "Benzin",
-    km: "75'000 km",
-    power: "367 PS (270 kW)",
-    transmission: "Automat",
-    consumption: "10.1 l/100 km",
-    image: IMG2("90/20749090/1818956404.jpeg"),
-    images: [
-      "https://images.autoscout24.ch/public/listing/90/20749090/1153125709.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/90/20749090/1383424211.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/90/20749090/968404780.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/90/20749090/1058318821.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/90/20749090/1849354968.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/90/20749090/129140398.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/90/20749090/1170092555.jpeg?w=1920",
-    ],
-    detailUrl: `${BASE}/20749090`,
-  },
-  {
     id: "20748960",
     name: "VW Golf 2.0 TDI GTD DSG",
     highlights: "Tolle Ausstattung · Gepflegter Zustand · 12 Monate Garantie · Apple CarPlay · Rückfahrkamera",
@@ -582,7 +770,7 @@ Leasing/Kredit/Eintausch Möglich
 !!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
 Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
 Irrtümer und Zwischenverkauf Vorbehalten`,
-    price: "CHF 48'900.–",
+    price: "CHF 44'900.–",
     firstRegistration: "04.2015",
     fuel: "Benzin",
     km: "72'000 km",
@@ -650,96 +838,6 @@ Irrtümer und Zwischenverkauf Vorbehalten`,
     detailUrl: `${BASE}/20676398`,
   },
   {
-    id: "20619082",
-    name: "BMW M850i xDrive Steptronic",
-    highlights: "CH-Fahrzeug · Carbon Core Edition · Nahezu Vollausstattung · Garantie",
-    description: `Wunderschöner BMW M850i Xdrive
-Sehr Gepflegtes Fahrzeug
-CH-Fahrzeug
-12MONATE Garantie
-Gratis Service bis 146000KM Inkl. Flüssigkeiten
-8FACH Bereift (Originalfelgen)
-H&R Tieferlegung
-Nahezu Vollausstattung mit:
-Glas Applikationen
-Laser Light
-Carbon Core Packet
-Harman Kardon Soundsystem
-Alcantara Dachhimmel
-Vollleder Ausstattung
-Sitzheizung + Sitzkühlung
-Lenkradheizung
-Softclose
-Head-Up Display
-360GRAD Kamera + Rückfahrkamera
-Individual Lederausstattung
-UVM!!!
-
-Leasing/Kredit/Eintausch Möglich
-!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
-Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
-Irrtümer und Zwischenverkauf Vorbehalten`,
-    price: "CHF 52'900.–",
-    firstRegistration: "01.2019",
-    fuel: "Benzin",
-    km: "76'500 km",
-    power: "530 PS (390 kW)",
-    transmission: "Automat",
-    consumption: "11.3 l/100 km",
-    image: IMG("82/20619082/877753731.jpeg"),
-    images: [
-      "https://images.autoscout24.ch/public/listing/82/20619082/48758679.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/82/20619082/54808223.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/82/20619082/1334086303.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/82/20619082/1041171946.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/82/20619082/1847668148.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/82/20619082/1528785577.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/82/20619082/506078903.jpeg?w=1920",
-    ],
-    detailUrl: `${BASE}/20619082`,
-  },
-  {
-    id: "20604919",
-    name: "Porsche Cayman GT4",
-    highlights: "Porsche Approved Garantie · PPF Schutzfolie · Martini Design · Schalensitze",
-    description: `Wunderschöner Porsche GT4 im Martini Design
-Neuwertiger Zustand
-(Folierung Kann Entfernt Werden)
-Front Inkl. Seiten in PPF Schutzfolie Foliert
-Frisch ab MFK
-Frisch ab Service (Servicegpflegt bei Porsche)
-Porsche Approved Garantie bis 10.2026 (Verlängerbar)
-Carbon Schalensitze Inkl. 3PUNKTE Gurte
-Überrollkäfig
-Sportauspuffanlage
-Volllederausstattung
-Fahrwerksverstellung
-UVM!!!
-
-Leasing/Kredit/Eintausch Möglich
-!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
-Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
-Irrtümer und Zwischenverkauf Vorbehalten`,
-    price: "CHF 82'900.–",
-    firstRegistration: "08.2016",
-    fuel: "Benzin",
-    km: "58'000 km",
-    power: "385 PS (283 kW)",
-    transmission: "Schaltgetriebe",
-    consumption: "10.3 l/100 km",
-    image: IMG("919/20604919/926204139.jpeg"),
-    images: [
-      "https://images.autoscout24.ch/public/listing/919/20604919/1732602185.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/919/20604919/1066986446.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/919/20604919/2039927017.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/919/20604919/180076563.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/919/20604919/140794589.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/919/20604919/1985484554.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/919/20604919/955283841.jpeg?w=1920",
-    ],
-    detailUrl: `${BASE}/20604919`,
-  },
-  {
     id: "20583360",
     name: "Mercedes-Benz E 220 d Coupé Avantgarde 9G-Tronic",
     highlights: "H&R Tieferlegung · JP Racing Felgen 20\" · Facelift · 8-fach bereift",
@@ -763,7 +861,7 @@ Leasing/Kredit/Eintausch Möglich
 !!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
 Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
 Irrtümer und Zwischenverkauf Vorbehalten`,
-    price: "CHF 43'900.–",
+    price: "CHF 39'900.–",
     firstRegistration: "10.2020",
     fuel: "Diesel",
     km: "57'000 km",
@@ -802,7 +900,7 @@ Leasing/Kredit/Eintausch Möglich
 !!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
 Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
 Irrtümer und Zwischenverkauf Vorbehalten`,
-    price: "CHF 64'900.–",
+    price: "CHF 59'900.–",
     firstRegistration: "04.2023",
     fuel: "Elektro",
     km: "38'000 km",
@@ -858,7 +956,7 @@ Leasing/Kredit/Eintausch Möglich
 !!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
 Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
 Irrtümer und Zwischenverkauf Vorbehalten`,
-    price: "CHF 508'900.–",
+    price: "CHF 484'900.–",
     firstRegistration: "05.2025",
     fuel: "Plug-in Hybrid",
     km: "5'800 km",
@@ -875,90 +973,6 @@ Irrtümer und Zwischenverkauf Vorbehalten`,
       "https://images.autoscout24.ch/public/listing/47/20488047/496841587.jpeg?w=1920",
     ],
     detailUrl: `${BASE}/20488047`,
-  },
-  {
-    id: "20367651",
-    name: "Chevrolet Corvette 5.7 LT1 Convertible",
-    highlights: "Sehr gepflegt · Wenig Kilometer · Neue Reifen · Frisch ab MFK",
-    description: `Fahrzeug Wird bei Kauf Frisch Geprüft
-Sehr Gepflegtes Fahrzeug
-Wenig Kilometer
-Automatik Getriebe
-Klappscheinwerfer
-Neue Reifen
-UVM!!!
-
-Eintausch Möglich
-!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
-Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
-Irrtümer und Zwischenverkauf Vorbehalten`,
-    price: "CHF 17'900.–",
-    firstRegistration: "04.1993",
-    fuel: "Benzin",
-    km: "75'000 km",
-    power: "282 PS (207 kW)",
-    transmission: "Automat",
-    image: IMG("651/20367651/303481216.jpeg"),
-    images: [
-      "https://images.autoscout24.ch/public/listing/651/20367651/271636188.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/651/20367651/1180005951.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/651/20367651/355031426.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/651/20367651/942418422.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/651/20367651/1579629400.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/651/20367651/2067167339.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/651/20367651/659356752.jpeg?w=1920",
-    ],
-    detailUrl: `${BASE}/20367651`,
-  },
-  {
-    id: "20111099",
-    name: "Porsche 911 Turbo S Cabriolet PDK",
-    highlights: "CH-Fahrzeug · Porsche Garantie · Vossen Felgen · KW Tieferlegung",
-    description: `Wunderschöner Porsche Turbo S Cabriolet
-CH-Fahrzeug aus Seriöser Hand
-2JAHRE Porsche Approved bis 7.2028
-Frisch ab Grossem Service
-8FACH Bereift mit Spezialfelgen Sommer + Winter
-KW Tieferlegungsfedern
-Alles Eingetragen
-Vossen 20/21" Felgen
-Titan Forged 20/21 Felgen
-Nahezu Vollausstattung wie:
-Keramik Bremsanlage
-Luftfahrwerk Vorderachse
-Abstandsregeltempomat (ACC)
-360GRAD Kamera
-Burmester High End Soundsystem
-Sitzheizung + Sitzkühlung
-Volllederausstattung
-Sport Chrono Paket
-Sportabgasanlage
-UVM!!!
-
-Wird im Kundenauftrag Verkauft
-
-Leasing/Kredit/Eintausch Möglich
-!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
-Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
-Irrtümer und Zwischenverkauf Vorbehalten`,
-    price: "CHF 199'900.–",
-    firstRegistration: "07.2022",
-    fuel: "Benzin",
-    km: "13'500 km",
-    power: "650 PS (478 kW)",
-    transmission: "Halbautomat",
-    consumption: "12.5 l/100 km",
-    image: IMG("99/20111099/434846005.jpeg"),
-    images: [
-      "https://images.autoscout24.ch/public/listing/99/20111099/1420821015.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/99/20111099/542134660.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/99/20111099/785368224.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/99/20111099/1100470891.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/99/20111099/1591523247.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/99/20111099/677547599.jpeg?w=1920",
-      "https://images.autoscout24.ch/public/listing/99/20111099/160150396.jpeg?w=1920",
-    ],
-    detailUrl: `${BASE}/20111099`,
   },
   {
     id: "12846160",

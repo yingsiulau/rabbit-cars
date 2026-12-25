@@ -15,10 +15,12 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
 KEEP = set("""ABS ESP ASR DAB DAB+ PDC LED MFK DSG AMG BMW VW SUV USB GPS TDI TSI HDI CDI FSI TFSI PS KM RS GT GTS
 GTI GTD AWD ACC UVM AHK TV HD DVD CD EU CH AG CHF ISOFIX MMI BOSE CO2 SRT HEMI HUD NAV VIP ABT MTM OZ BBS
-RDKS TPMS CarPlay""".split())
+RDKS TPMS CarPlay KW CH""".split())
 SMALL = set("und oder mit ohne für von vom zum zur im in am an auf aus ab bei nach der die das den dem des ein eine einer".split())
 
 def word(w):
+    if "-" in w and not re.search(r"\d", w):
+        return "-".join(word(x) for x in w.split("-"))
     core = re.sub(r"[^\wÄÖÜäöü+]", "", w)
     if core.upper() in KEEP or re.search(r"\d", core):
         return w
@@ -47,6 +49,9 @@ def build(vid):
     lines = [html.unescape(l).strip() for l in re.sub(r"<[^>]+>", "\n", text).split("\n") if l.strip()]
     k = next(i for i, l in enumerate(lines) if re.fullmatch(r"\+\d+ Bilder", l))
     name = lines[k + 1]
+    first, _, rest = name.partition(" ")  # Marke in GROSSBUCHSTABEN -> Titel-Schreibweise (BMW/VW bleiben)
+    if first.isupper() and first not in KEEP and first not in ("BMW", "VW"):
+        name = word(first) + " " + rest
     sub = lines[k + 2]
     price = next(l for l in lines if l.startswith("CHF")).replace(".-", ".–")
     spec = {}

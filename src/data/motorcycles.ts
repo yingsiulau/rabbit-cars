@@ -1,5 +1,5 @@
 // Mock-Daten der aktuellen Rabbit-Cars Motorräder (Stand: Scrape von
-// motoscout24.ch/de/s/seller-63793, 13.10.2026).
+// motoscout24.ch/de/s/seller-63793, 25.12.2026).
 // Später wird dieses Modul durch einen echten Fetch ersetzt (AS24 Händler-Feed / Listing API).
 
 import type { Vehicle } from "./vehicles";
@@ -8,75 +8,6 @@ const BASE = "https://www.motoscout24.ch/de/d";
 const IMG = (path: string) => `https://listing-images.motoscout24.ch/listing/${path}?w=1920`;
 
 const rawMotorcycles: Omit<Vehicle, "category">[] = [
-  {
-    id: "12265610",
-    name: "Ducati Streetfighter V4 S Supreme Edition",
-    highlights: "Supreme Edition · Nr. 166/250 · Heckumbau · Spezial Blinker vorne + hinten",
-    description: `DUCATI Streetfighter V4S Supreme Edition
-Nummeriert Limitiert 166/250 Stück Weltweit
-Neu / Keine Kilometer
-Inkl. Originale Holzkiste von Supreme
-Heckumbau / Kurzheck (Original Vorhanden)
-Spezial Blinker Vorne + Hinten (Original Vorhanden)`,
-    price: "CHF 44'900.–",
-    firstRegistration: "Neufahrzeug",
-    fuel: "Benzin",
-    km: "2 km",
-    power: "208 PS (153 kW)",
-    transmission: "Schaltgetriebe manuell",
-    image: IMG("610/12265610/1387389193.jpeg"),
-    images: [
-      "https://listing-images.motoscout24.ch/listing/610/12265610/1540351311.jpeg?w=1920",
-      "https://listing-images.motoscout24.ch/listing/610/12265610/1608880026.jpeg?w=1920",
-      "https://listing-images.motoscout24.ch/listing/610/12265610/953983391.jpeg?w=1920",
-      "https://listing-images.motoscout24.ch/listing/610/12265610/1210746668.jpeg?w=1920",
-      "https://listing-images.motoscout24.ch/listing/610/12265610/1278693972.jpeg?w=1920",
-      "https://listing-images.motoscout24.ch/listing/610/12265610/1392127864.jpeg?w=1920",
-      "https://listing-images.motoscout24.ch/listing/610/12265610/1038115397.jpeg?w=1920",
-    ],
-    detailUrl: `${BASE}/ducati-streetfighter-v4-s-supreme-edition-12265610`,
-  },
-  {
-    id: "11967082",
-    name: "Ducati XDiavel Nera",
-    highlights: "Neuzustand · Einzelstück · Nera Edition Nr. 374/500 · Komplettumbau · ZARD Auspuffanlage",
-    description: `Eine der Schönsten DUCATI Diavel V2
-Nera Edition Nr 374/500 Weltweit
-Absoluter Neuzustand mit Viel Zubehör
-Einzelstück Komplettumbau
-Alle Originalteile Vorhanden
-ZARD Komplett-Auspuffanlage
-Offene Kupplung von CNC Racing
-Roland Sands Design Zubehör
-Spezial Felgen
-Spezial Blinker Vorne + Hinten
-Kennzeichenhalter Seitlich
-UVM!!!
-
-Muss Unbedingt Live Gesehen Werden
-
-Leasing/Kredit/Eintausch Möglich
-!!!Bei Uns Bezahlen Sie Keinerlei Ablieferungskosten!!!
-Wir Sind Momentan auf der Suche nach Geprüften und Gepflegten Fahrzeugen!!!
-Irrtümer und Zwischenverkauf Vorbehalten`,
-    price: "CHF 24'900.–",
-    firstRegistration: "08.2023",
-    fuel: "Benzin",
-    km: "2'500 km",
-    power: "160 PS (118 kW)",
-    transmission: "Schaltgetriebe manuell",
-    image: IMG("82/11967082/1933951161.jpg"),
-    images: [
-      "https://listing-images.motoscout24.ch/listing/82/11967082/43484986.jpg?w=1920",
-      "https://listing-images.motoscout24.ch/listing/82/11967082/727636918.jpg?w=1920",
-      "https://listing-images.motoscout24.ch/listing/82/11967082/1759152220.jpg?w=1920",
-      "https://listing-images.motoscout24.ch/listing/82/11967082/1800355300.jpg?w=1920",
-      "https://listing-images.motoscout24.ch/listing/82/11967082/2093968235.jpg?w=1920",
-      "https://listing-images.motoscout24.ch/listing/82/11967082/2121373822.jpg?w=1920",
-      "https://listing-images.motoscout24.ch/listing/82/11967082/2130118111.jpg?w=1920",
-    ],
-    detailUrl: `${BASE}/ducati-xdiavel-nera-11967082`,
-  },
   {
     id: "20520504",
     name: "Ducati Streetfighter V2",
